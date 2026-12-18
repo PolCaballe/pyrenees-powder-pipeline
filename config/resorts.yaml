@@ -1,0 +1,80 @@
+resorts:
+  - slug: baqueira-beret
+    name: Baqueira Beret
+    region: Val d'Aran
+    country: ES
+    latitude: 42.699
+    longitude: 0.934
+    elevation_base_m: 1500
+    elevation_mid_m: 2050
+    elevation_summit_m: 2610
+
+  - slug: grandvalira
+    name: Grandvalira
+    region: Andorra
+    country: AD
+    latitude: 42.542
+    longitude: 1.733
+    elevation_base_m: 1710
+    elevation_mid_m: 2150
+    elevation_summit_m: 2640
+
+  - slug: ordino-arcalis
+    name: Ordino Arcalís
+    region: Andorra
+    country: AD
+    latitude: 42.632
+    longitude: 1.499
+    elevation_base_m: 1940
+    elevation_mid_m: 2280
+    elevation_summit_m: 2625
+
+  - slug: boi-taull
+    name: Boí Taüll
+    region: Alta Ribagorça
+    country: ES
+    latitude: 42.478
+    longitude: 0.870
+    elevation_base_m: 2020
+    elevation_mid_m: 2380
+    elevation_summit_m: 2751
+
+  - slug: la-molina-masella
+    name: La Molina + Masella
+    region: Cerdanya
+    country: ES
+    latitude: 42.336
+    longitude: 1.936
+    elevation_base_m: 1600
+    elevation_mid_m: 2050
+    elevation_summit_m: 2537
+
+  - slug: formigal-panticosa
+    name: Formigal-Panticosa
+    region: Valle de Tena
+    country: ES
+    latitude: 42.774
+    longitude: -0.365
+    elevation_base_m: 1500
+    elevation_mid_m: 1875
+    elevation_summit_m: 2250
+
+  - slug: cerler
+    name: Cerler
+    region: Valle de Benasque
+    country: ES
+    latitude: 42.589
+    longitude: 0.540
+    elevation_base_m: 1500
+    elevation_mid_m: 2065
+    elevation_summit_m: 2630
+
+  - slug: candanchu-astun
+    name: Candanchú-Astún
+    region: Valle del Aragón
+    country: ES
+    latitude: 42.788
+    longitude: -0.527
+    elevation_base_m: 1530
+    elevation_mid_m: 1965
+    elevation_summit_m: 2400

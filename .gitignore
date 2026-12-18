@@ -1,0 +1,31 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Local emulator runtime state, certs & credentials
+.local/
+.env
+.env.*
+!.env.example
+
+# OpenTofu / Terraform (keep .terraform.lock.hcl tracked)
+**/.terraform/
+**/*.tfstate
+**/*.tfstate.*
+**/crash.log
+**/crash.*.log
+**/*.auto.tfvars
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
